@@ -1,2 +1,5 @@
-Welcome to the my-blog-practice wiki!
-Installation
+### Clone the Repository
+
+```bash
+git clone https://github.com/USERNAME/REPO.git
+cd REPO
